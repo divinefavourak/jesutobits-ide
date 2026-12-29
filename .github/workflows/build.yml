@@ -35,7 +35,8 @@ jobs:
       matrix:
         include:
           - { name: Windows x64, os: windows-latest, target: win32-x64 }
-          - { name: Linux x64, os: ubuntu-latest, target: linux-x64 }
+          # Not ubuntu-latest: VS Code's .deb step fails with Ubuntu 26.04's dpkg-shlibdeps.
+          - { name: Linux x64, os: ubuntu-24.04, target: linux-x64 }
           - { name: macOS Apple Silicon, os: macos-latest, target: darwin-arm64 }
           - { name: macOS Intel, os: macos-15-intel, target: darwin-x64 }
     steps:

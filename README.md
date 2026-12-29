@@ -129,7 +129,7 @@ Each target follows the steps of VS Code's own release pipelines (`vscode/build/
 | Job | Runner | Artifacts |
 |---|---|---|
 | Windows x64 | `windows-latest` | `jesutobits-windows-x64-setup` |
-| Linux x64 | `ubuntu-latest` | `jesutobits-linux-x64-deb`, `-rpm`, `-tar` |
+| Linux x64 | `ubuntu-24.04` | `jesutobits-linux-x64-deb`, `-rpm`, `-tar` |
 | macOS Apple Silicon | `macos-latest` | `jesutobits-darwin-arm64-dmg`, `-zip` |
 | macOS Intel | `macos-15-intel` | `jesutobits-darwin-x64-dmg`, `-zip` |
 
