@@ -124,7 +124,7 @@ Each target follows the steps of VS Code's own release pipelines (`vscode/build/
 
 ### CI
 
-[`.github/workflows/build.yml`](.github/workflows/build.yml) runs on every push to `main` (and by hand from the Actions tab). It builds the Jesutobits extension from the `jesutobits` repository (the `pivot/code-oss` branch until it is merged; choose another ref when running it by hand), then the app with it built in, on four runners at once:
+[`.github/workflows/build.yml`](.github/workflows/build.yml) runs on every push to `main` (and by hand from the Actions tab). It builds the Jesutobits extension from the `jesutobits` repository (the `main` branch, or the tag of the same name for a release; choose another ref when running it by hand), then the app with it built in, on four runners at once:
 
 | Job | Runner | Artifacts |
 |---|---|---|
